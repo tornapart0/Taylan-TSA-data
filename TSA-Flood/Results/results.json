@@ -1,0 +1,62 @@
+{
+  "simulated": {
+    "test_hours": 1752,
+    "threshold": 121.00671032971111,
+    "results": [
+      {
+        "model": "Persistence",
+        "mae": 6.713910749893438,
+        "episodes": 6,
+        "warned_early": 0,
+        "false_alarm_episodes": 0,
+        "median_early_hours": null
+      },
+      {
+        "model": "Local network",
+        "mae": 3.4718142232804903,
+        "episodes": 6,
+        "warned_early": 6,
+        "false_alarm_episodes": 3,
+        "median_early_hours": 2.5
+      },
+      {
+        "model": "Upstream GNN",
+        "mae": 3.0858542698246914,
+        "episodes": 6,
+        "warned_early": 6,
+        "false_alarm_episodes": 2,
+        "median_early_hours": 2.5
+      }
+    ]
+  },
+  "observed": {
+    "test_hours": 232,
+    "threshold": 4921.467937689599,
+    "results": [
+      {
+        "model": "Persistence",
+        "mae": 228.8782359022345,
+        "episodes": 0,
+        "warned_early": 0,
+        "false_alarm_episodes": 0,
+        "median_early_hours": null
+      },
+      {
+        "model": "Local network",
+        "mae": 275.49012300415944,
+        "episodes": 0,
+        "warned_early": 0,
+        "false_alarm_episodes": 0,
+        "median_early_hours": null
+      },
+      {
+        "model": "Upstream GNN",
+        "mae": 306.86272186273516,
+        "episodes": 0,
+        "warned_early": 0,
+        "false_alarm_episodes": 0,
+        "median_early_hours": null
+      }
+    ]
+  }
+}

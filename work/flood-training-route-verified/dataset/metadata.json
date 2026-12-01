@@ -1,8 +1,0 @@
-{
-  "kind": "synthetic",
-  "seed": 17,
-  "hours": 180,
-  "interval": "hourly",
-  "provenance": "Simulated storms and simplified upstream routing. No field observations.",
-  "thresholds": "Artificial discharge thresholds for research demonstration only."
-}

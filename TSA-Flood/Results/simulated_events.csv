@@ -1,0 +1,19 @@
+model,onset,duration_hours,lead_hours_at_first_matching_forecast
+Persistence,7207,21,0
+Persistence,7906,17,0
+Persistence,7954,7,0
+Persistence,8049,11,0
+Persistence,8236,6,0
+Persistence,8340,23,0
+Local network,7207,21,2
+Local network,7906,17,2
+Local network,7954,7,3
+Local network,8049,11,3
+Local network,8236,6,2
+Local network,8340,23,3
+Upstream GNN,7207,21,2
+Upstream GNN,7906,17,3
+Upstream GNN,7954,7,3
+Upstream GNN,8049,11,2
+Upstream GNN,8236,6,2
+Upstream GNN,8340,23,3
