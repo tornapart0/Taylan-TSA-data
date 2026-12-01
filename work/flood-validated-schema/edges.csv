@@ -1,0 +1,6 @@
+upstream_id,downstream_id
+headwater_a,upper
+headwater_b,upper
+upper,middle
+tributary,middle
+middle,outlet

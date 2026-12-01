@@ -1,0 +1,26 @@
+{
+  "kind": "observed",
+  "provenance": "USGS approved observed discharge; ERA5 retrospective reanalysis precipitation via Open-Meteo.",
+  "candidate_date_range_utc": [
+    "2024-01-01",
+    "2024-04-30"
+  ],
+  "retained_range_utc": [
+    "2024-02-13T11:00:00+00:00",
+    "2024-04-01T15:00:00+00:00"
+  ],
+  "hours": 1157,
+  "complete_hours_before_contiguity_filter": 2902,
+  "selection": "Longest contiguous intersection; exact top-of-hour gauge values; no interpolation.",
+  "units": "Hourly precipitation accumulation in mm; discharge converted from ft\u00b3/s to m\u00b3/s.",
+  "thresholds": "Training-only station-specific 95th percentile; research high-flow proxy, not official flood stage.",
+  "topology": "Harrisburg \u2192 Marietta \u2192 Conowingo; simplified gauge chain, reservoir operations unmodeled.",
+  "graph_source": "https://pubs.usgs.gov/of/2014/1235/pdf/ofr2014-1235.pdf",
+  "streamflow_requests": [
+    "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-01570500&parameter_code=00060&datetime=2024-01-01%2F2024-04-30T23%3A59%3A59Z&limit=10000&f=json",
+    "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-01576000&parameter_code=00060&datetime=2024-01-01%2F2024-04-30T23%3A59%3A59Z&limit=10000&f=json",
+    "https://api.waterdata.usgs.gov/ogcapi/v1/collections/continuous/items?monitoring_location_id=USGS-01578310&parameter_code=00060&datetime=2024-01-01%2F2024-04-30T23%3A59%3A59Z&limit=10000&f=json"
+  ],
+  "weather_request": "https://archive-api.open-meteo.com/v1/archive?latitude=40.25%2C40.05%2C39.658&longitude=-76.89%2C-76.53%2C-76.175&start_date=2024-01-01&end_date=2024-04-30&hourly=precipitation&models=era5&timezone=GMT",
+  "satellite_features": false
+}

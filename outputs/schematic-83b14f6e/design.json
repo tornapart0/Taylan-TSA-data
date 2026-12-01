@@ -1,0 +1,36 @@
+{
+  "title": "Waterwheel Schematic",
+  "unknowns": [
+    "Millpond",
+    "Water entry point",
+    "Wheel type (undershot/overshot)",
+    "Axle orientation"
+  ],
+  "nodes": [
+    {
+      "id": "0",
+      "label": "Headrace"
+    },
+    {
+      "id": "1",
+      "label": "Waterwheel"
+    },
+    {
+      "id": "2",
+      "label": "Tailrace"
+    }
+  ],
+  "connections": [
+    {
+      "from": "0",
+      "to": "1",
+      "label": ""
+    },
+    {
+      "from": "1",
+      "to": "2",
+      "label": ""
+    }
+  ],
+  "source": "Concept diagram · Water wheel"
+}

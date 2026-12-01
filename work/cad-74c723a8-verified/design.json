@@ -1,0 +1,71 @@
+{
+  "title": "Triangle Spacer CAD Features",
+  "features": [
+    {
+      "operation": "add",
+      "shape": "profile",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        8
+      ],
+      "through": false,
+      "repeat": 1,
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          0,
+          30
+        ]
+      ]
+    }
+  ],
+  "unknowns": [],
+  "evidenceIds": [
+    1
+  ],
+  "assumptions": [
+    "The polygon is extruded vertically (Z-direction) by 8 mm, centered on Z=0."
+  ],
+  "source": "",
+  "sources": [
+    {
+      "name": "Triangle Spacer Bench Report.pdf",
+      "location": "PDF page 1",
+      "quote": "Triangle Spacer Bench Report The spacer has a triangular cross section. Polygon points in millimeters: (0,0), (40,0), (0,30). Extrude that polygon by 8 mm, centered about Z = 0."
+    },
+    {
+      "name": "CAD - OpenSCAD User Manual.pdf",
+      "location": "PDF page 5",
+      "quote": "as its geometry engine. OpenSCAD provides two types of 3D modelling: Constructive Solid Geometry (CSG) extrusion of 2D primitives into 3D space. Autocad DXF files are used as the data exchange format for 2D outlines. In addition to 2D paths for extrusion it is also possible",
+      "role": "Modeling method"
+    },
+    {
+      "name": "CAD - Text2CAD (NeurIPS 2024).pdf",
+      "location": "PDF page 2",
+      "quote": "anguage Models [27, 26] for this task. Our annotated text prompts are multi-level in nature ranging from highly abstract (e.g., a long rectangular shape, a thin S-shaped object) to more specific with detailed parametric descriptions (e.g., first draw a rectangle from (x1, y1) and (x2, y2)....",
+      "role": "Modeling method"
+    },
+    {
+      "name": "CAD - CRAFT parametric OpenSCAD research.pdf",
+      "location": "PDF page 1",
+      "quote": "in their parametric structure. CRAFT combines semantic understanding, parametric planning, compilation, rendering, self-correction, and component-level verification within a layered recovery process, using multi-view visual feedback to detect and repair geometric errors. Across NopSCADlib, ABC, and Slice-100K, CRAFT is competitive with direct zero-shot baselines in perceptual and",
+      "role": "Modeling method"
+    }
+  ]
+}

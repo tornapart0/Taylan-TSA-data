@@ -1,0 +1,94 @@
+{
+  "title": "Pico waterwheel rotor | simplified paper-based CAD",
+  "features": [
+    {
+      "operation": "add",
+      "shape": "cylinder",
+      "size": [
+        546,
+        7
+      ],
+      "center": [
+        0,
+        0,
+        -302.25
+      ]
+    },
+    {
+      "operation": "add",
+      "shape": "cylinder",
+      "size": [
+        546,
+        7
+      ],
+      "center": [
+        0,
+        0,
+        302.25
+      ]
+    },
+    {
+      "operation": "add",
+      "shape": "box",
+      "size": [
+        101.6,
+        10,
+        600
+      ],
+      "center": [
+        222.1,
+        0,
+        0
+      ],
+      "repeat": 15
+    },
+    {
+      "operation": "cut",
+      "shape": "cylinder",
+      "size": [
+        25,
+        613.5
+      ],
+      "center": [
+        0,
+        0,
+        0.0
+      ],
+      "through": true
+    }
+  ],
+  "evidenceIds": [
+    1
+  ],
+  "assumptions": [
+    "The paper reports C-shaped blades for the experimental rotor. This draft uses straight paddles with the reported blade envelope.",
+    "The 7 mm side plates are modeling assumptions. The rotor model excludes the frame, gearing, and shaft hardware.",
+    "Rotor-only concept for an off-grid project. The generator, drivetrain, mounting loads, and electrical system need separate design inputs."
+  ],
+  "source": "",
+  "sources": [
+    {
+      "name": "Design and Parametric Optimization of the High-Speed Pico Waterwheel for Rural Electrification of Pakistan.pdf",
+      "location": "PDF page 5",
+      "quote": "(the area that is immersed in the water) and Vr is the relative velocity of the blade to the flowing water. This equation is valid when the Reynolds number is greater than 3000 for the flow i.e., (Re > 3000). The drag coefficients for the three chosen blade shapes, which were calculated from the numerical results and validated with the available literature of immersed bodies as described by Pritchard et al. [29], are given in Table 2. Table 2. Design Parameters of the fabricated waterwheel. Parameters Value Rotor diameter (mm) 546 Rotor width (mm) 611.5 Blade dimensions (mm) (length × width × thickness) 600 × 101.6 × 10 Number of blades immersed in water 4 Number of blades installed on the rim 15 Upstream velocity of water V1 (m/s) 4.1 Downstream velocity of water V2 (m/s) 3.5 Shaft diameter (mm) 25 RPM of the Rotor 144 Yield strength Sy (N/m2) 3.51 × 108 Bending moment along Y-Axis My (N-m) 116.32 Bending moment along Z-Axis Mz (N-m) 66.386 Factor of safety (n) 3 Drive gear number"
+    },
+    {
+      "name": "CAD - OpenSCAD User Manual.pdf",
+      "location": "PDF page 5",
+      "quote": "as its geometry engine. OpenSCAD provides two types of 3D modelling: Constructive Solid Geometry (CSG) extrusion of 2D primitives into 3D space. Autocad DXF files are used as the data exchange format for 2D outlines. In addition to 2D paths for extrusion it is also possible",
+      "role": "Modeling method"
+    },
+    {
+      "name": "CAD - Text2CAD (NeurIPS 2024).pdf",
+      "location": "PDF page 2",
+      "quote": "anguage Models [27, 26] for this task. Our annotated text prompts are multi-level in nature ranging from highly abstract (e.g., a long rectangular shape, a thin S-shaped object) to more specific with detailed parametric descriptions (e.g., first draw a rectangle from (x1, y1) and (x2, y2)....",
+      "role": "Modeling method"
+    },
+    {
+      "name": "CAD - CRAFT parametric OpenSCAD research.pdf",
+      "location": "PDF page 1",
+      "quote": "in their parametric structure. CRAFT combines semantic understanding, parametric planning, compilation, rendering, self-correction, and component-level verification within a layered recovery process, using multi-view visual feedback to detect and repair geometric errors. Across NopSCADlib, ABC, and Slice-100K, CRAFT is competitive with direct zero-shot baselines in perceptual and",
+      "role": "Modeling method"
+    }
+  ]
+}

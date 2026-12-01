@@ -1,0 +1,26 @@
+{
+  "dataset_kind": "synthetic",
+  "lookback_hours": 12,
+  "horizon_hours": 3,
+  "best_epoch": 19,
+  "train_targets": 646,
+  "validation_targets": 220,
+  "test_targets": 220,
+  "test_start_utc": "2020-02-06T16:00:00+00:00",
+  "gnn": {
+    "mae_m3s": 2.966989040374756,
+    "rmse_m3s": 4.499807357788086,
+    "threshold_hits": 146,
+    "threshold_false_alarms": 45,
+    "threshold_misses": 110,
+    "critical_success_index": 0.4850498338870432
+  },
+  "persistence": {
+    "mae_m3s": 3.7130126953125,
+    "rmse_m3s": 5.831354141235352,
+    "threshold_hits": 145,
+    "threshold_false_alarms": 126,
+    "threshold_misses": 111,
+    "critical_success_index": 0.3795811518324607
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "title": "Angled profile check",
+  "features": [
+    {
+      "shape": "profile",
+      "operation": "add",
+      "size": [
+        8
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          40,
+          0
+        ],
+        [
+          0,
+          30
+        ]
+      ]
+    }
+  ]
+}

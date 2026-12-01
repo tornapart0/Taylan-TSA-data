@@ -1,0 +1,32 @@
+{
+  "title": "Washer check",
+  "features": [
+    {
+      "operation": "add",
+      "shape": "cylinder",
+      "size": [
+        20,
+        2
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "operation": "cut",
+      "shape": "cylinder",
+      "size": [
+        8,
+        4.0
+      ],
+      "center": [
+        0,
+        0,
+        0.0
+      ],
+      "through": true
+    }
+  ]
+}

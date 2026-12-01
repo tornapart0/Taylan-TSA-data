@@ -1,0 +1,66 @@
+{
+  "title": "Flat washer | estimated concept",
+  "features": [
+    {
+      "operation": "add",
+      "shape": "cylinder",
+      "size": [
+        20,
+        2
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "operation": "cut",
+      "shape": "cylinder",
+      "size": [
+        8,
+        4.0
+      ],
+      "center": [
+        0,
+        0,
+        0.0
+      ],
+      "through": true
+    }
+  ],
+  "assumptions": [
+    "Concept draft. Check all dimensions against the intended fit before use.",
+    "Estimated outside diameter 20 mm, bore 8 mm, thickness 2 mm."
+  ],
+  "evidenceIds": [
+    1
+  ],
+  "source": "",
+  "sources": [
+    {
+      "name": "wikipedia_en_all_nopic_2026-06.zim",
+      "location": "Washer (hardware)",
+      "quote": "Washer (hardware) A washer is a thin plate (typically disk-shaped, but sometimes square) with a hole (typically in the middle) that is normally used to distribute the load of a threaded fastener, such as a bolt or nut. Other uses are as a spacer, spring (Belleville washer, wave washer), wear pad, preload indicating device, locking device, and to reduce vibration (rubber washer). Washers are usually metal or plastic. High-quality bolted joints require hardened steel washers to prevent the loss of pre-load due to brinelling after the torque is applied. Washers are also important for preventing galvanic corrosion, particularly by insulating steel screws from aluminium surfaces. They may also be used in rotating applications, as a bearing. A thrust washer is used when a rolling element bearing is not needed either from a cost-performance perspective or due to space restraints. Coatings can be used to reduce wear and friction, either by hardening the surface or by providing a solid lubricant (i.e. a self-lubricating surface). Rubber or fiber gaskets used in taps (or faucets, valves, and other",
+      "role": "Design reference; estimated dimensions listed separately"
+    },
+    {
+      "name": "CAD - OpenSCAD User Manual.pdf",
+      "location": "PDF page 5",
+      "quote": "as its geometry engine. OpenSCAD provides two types of 3D modelling: Constructive Solid Geometry (CSG) extrusion of 2D primitives into 3D space. Autocad DXF files are used as the data exchange format for 2D outlines. In addition to 2D paths for extrusion it is also possible",
+      "role": "Modeling method"
+    },
+    {
+      "name": "CAD - Text2CAD (NeurIPS 2024).pdf",
+      "location": "PDF page 2",
+      "quote": "anguage Models [27, 26] for this task. Our annotated text prompts are multi-level in nature ranging from highly abstract (e.g., a long rectangular shape, a thin S-shaped object) to more specific with detailed parametric descriptions (e.g., first draw a rectangle from (x1, y1) and (x2, y2)....",
+      "role": "Modeling method"
+    },
+    {
+      "name": "CAD - CRAFT parametric OpenSCAD research.pdf",
+      "location": "PDF page 1",
+      "quote": "in their parametric structure. CRAFT combines semantic understanding, parametric planning, compilation, rendering, self-correction, and component-level verification within a layered recovery process, using multi-view visual feedback to detect and repair geometric errors. Across NopSCADlib, ABC, and Slice-100K, CRAFT is competitive with direct zero-shot baselines in perceptual and",
+      "role": "Modeling method"
+    }
+  ]
+}

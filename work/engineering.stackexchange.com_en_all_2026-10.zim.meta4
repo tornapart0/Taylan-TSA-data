@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metalink xmlns="urn:ietf:params:xml:ns:metalink">
+  <generator>MirrorBrain/2.19.0</generator>
+  <origin dynamic="true">https://lb.download.kiwix.org/zim/stack_exchange/engineering.stackexchange.com_en_all_2026-10.zim.meta4</origin>
+  <published>2026-11-25T21:37:34Z</published>
+  <publisher>
+    <name>Kiwix project</name>
+    <url>https://kiwix.org</url>
+  </publisher>
+
+  <file name="engineering.stackexchange.com_en_all_2026-10.zim">
+    <size>258556632</size>
+
+    <!-- <mtime>1792442850</mtime> -->
+
+    <!-- internal id: 11938 -->
+    <hash type="md5">ed567cd48e8616d8ff6a73dca946c0c9</hash>
+    <hash type="sha-1">5189dcb3d83d9412112705cac5a44367bcad78a4</hash>
+    <hash type="sha-256">5c0e625750963139cd274c4d75f310ed742a5eaf305b790e0c619f80a9d572a1</hash>
+    <pieces length="4194304" type="sha-1">
+      <hash>62b486fa554043c50c770b2018b0a9101cffa677</hash>
+      <hash>f5bfdb9b424699e4a2f34e6494fda8c1a72c9ab5</hash>
+      <hash>23ec6802106b4489728494b320502e7011f979df</hash>
+      <hash>7a29cc2b3d86f6308543cc157443c1726ac29598</hash>
+      <hash>7bcde0319755d772c61bc1c5fa1d91418d7046b6</hash>
+      <hash>757bcfbdedbbbb0d94fdd18f573c8a042f614ae7</hash>
+      <hash>e6f9e2e638175cefe591b0f807a44c4cd09829b8</hash>
+      <hash>86264ae43deac2bb7c27f6593b947faca3ad9b32</hash>
+      <hash>c91fa507f49bc1bb41713381768ca8cf8ccf791a</hash>
+      <hash>8729065a249b01181fce8190760e0b3e1ea94a72</hash>
+      <hash>2edc7f7347e8a64cb7c0a1270ff875298c654a0f</hash>
+      <hash>2b2421ffa520e239542e00dfd1260758843676e9</hash>
+      <hash>7a412640aff716ce2885766be7e89b978bba8ccd</hash>
+      <hash>e5e4f724585c67abc76e3f4461ad75d5147406fe</hash>
+      <hash>97b2fcd72aeaf6a10c2131db9809fa2f551434b9</hash>
+      <hash>fbe46a94d7393dbd28d54ebcb0cff3fdc9efc80b</hash>
+      <hash>37d706141462c171530a88da3bd64a70c9914540</hash>
+      <hash>752fe78aad3bf40e723a18bf4650c2b055714bbf</hash>
+      <hash>19d153c167d04e1061eced26444fc3c784e3baf1</hash>
+      <hash>e04c65d5eeb7fa91c8779e08cf5425933d1b28e4</hash>
+      <hash>4ad7bb7720e3c2b9c5b608dc76750dc2c4245501</hash>
+      <hash>4c7cea97fbe0c94f6e249397f2e5339265fac496</hash>
+      <hash>daa8e5e4bea0714eeaf603a6ef85642d00f01088</hash>
+      <hash>fb1b81425b45386a653d246802c3cece61b459a4</hash>
+      <hash>a938a9619bbf389114dd83ee60f49853c79cc0bf</hash>
+      <hash>3eb4a89c40f03dd00f8480ac0c629ba1ec842b76</hash>
+      <hash>218599268f21a887ad61ce5e5874a568753b86e2</hash>
+      <hash>e861ec841fe8403fab8721205bc1087d1c85bc76</hash>
+      <hash>bf44702acfbdc12072ab92c5156fcab141daee3b</hash>
+      <hash>ffb6872694fd38cbc5d3bda0aad7f106bdb1603c</hash>
+      <hash>693dd4358aa49ef789303c8f19341401e6bfd084</hash>
+      <hash>eae60bfcedaa629bba0a3c3c6dca0d0b22e1b85c</hash>
+      <hash>ac55522d39d38a1ae8076af558c87d25f68a84b8</hash>
+      <hash>4cb309160e6b3bc87ee3bd98a2103bdb61179812</hash>
+      <hash>fa7e7fb44201971e7be37dbb40faa4f8f46fdd84</hash>
+      <hash>8fb4655dcdc0ceb527ba1c418e17979afe77f3ab</hash>
+      <hash>0778471de0d6aa18a7c324b772d48cfb7b576642</hash>
+      <hash>401695200437f688fac8526af724856a9eeeeb27</hash>
+      <hash>8350d463a1d7244c7d2a195c1ed9e5314d5a9d1c</hash>
+      <hash>52484ebb247c94d4d3e145d8f30a7b6eaec802df</hash>
+      <hash>85e210065be307a252af6ae08770a425ad623c25</hash>
+      <hash>4021a3f4151ef6228a5349300dae96896ea7ef4c</hash>
+      <hash>0fe9f0ef2cff6fcda3a760815c263abab03508a0</hash>
+      <hash>235ccaa06e90ce80f9241417a556f25d51c7a16b</hash>
+      <hash>a7424649e13ef0f46b51e61a12fcc3ba523997a3</hash>
+      <hash>482f6c96a20280d892e342a20267b257382bc0cb</hash>
+      <hash>d48405862e2edf05b071f5bca6de77865d92c1e7</hash>
+      <hash>27041fc2c9a616806ff2ee44713997e197874889</hash>
+      <hash>16857921ef0949b7c9be46dd6f22c80466166ffd</hash>
+      <hash>16bb6c8735462873fc9048d655ca909511c83ff6</hash>
+      <hash>11d832c10b65daf894ee73768e812d4188c70b98</hash>
+      <hash>c412e15e5966b90495204353a3299d8da22a41fe</hash>
+      <hash>6978f0d1bb75f144aa65908ecaec7b1ce07ffa1c</hash>
+      <hash>58e0c2a4237bae2c5873d9d308754cb8507d2362</hash>
+      <hash>fc6392e7ee6e1561ead9672fafab95430ec39824</hash>
+      <hash>438f507483e240e41726e78ffd5ed397b2cc6914</hash>
+      <hash>6d8343aa67ab501429d1f187a44f85455dccb900</hash>
+      <hash>3b71fc30d229d0d25de54ef777eeedf0f711f8d8</hash>
+      <hash>d5ed9b3ac247fa14871c75e834050fb7b421c5f9</hash>
+      <hash>2f52b03a63b4d286db299707f54ff768bb4c8fd3</hash>
+      <hash>b38508e9e0c5c8abab98dc55814fe962433d7176</hash>
+      <hash>07d454789ee85ae3a074c28a0b30e05d975d76bb</hash>
+    </pieces>
+
+
+    <!-- Found 8 mirrors: 0 in the same network prefix, 0 in the same autonomous system,
+         1 handling this country, 0 in the same region, 3 elsewhere -->
+
+    <!-- Mirrors in the same network (unknown): -->
+
+    <!-- Mirrors in the same AS (unknown): -->
+
+    <!-- Mirrors which handle this country (US): -->
+    <url location="us" priority="1">https://wi.mirror.driftle.ss/kiwix/zim/stack_exchange/engineering.stackexchange.com_en_all_2026-10.zim</url>
+
+    <!-- Mirrors in the same continent (NA): -->
+
+    <!-- Mirrors in the rest of the world: -->
+    <url location="nl" priority="2">https://ftp.nluug.nl/pub/kiwix/zim/stack_exchange/engineering.stackexchange.com_en_all_2026-10.zim</url>
+    <url location="fr" priority="3">https://mirror.download.kiwix.org/zim/stack_exchange/engineering.stackexchange.com_en_all_2026-10.zim</url>
+    <url location="dk" priority="4">https://mirrors.dotsrc.org/kiwix/zim/stack_exchange/engineering.stackexchange.com_en_all_2026-10.zim</url>
+  </file>
+</metalink>

@@ -1,0 +1,21 @@
+Farm Map Layout: Zone-Based Site Plan
+=====================================
+
+Operating plan
+--------------
+1. Before planting, walk the parcel. Confirm access, sun, drainage, water source, and soil conditions; mark the beds and paths in the field.
+2. Assign a weekly steward for irrigation, tools, and maintenance. Check soil moisture, clear blocked lines, and keep a record of repairs.
+3. Use a local planting calendar. Log crop families and cover crops by bed, then review the rotation and workload at the end of each season.
+4. Recurring: Daily check drip lines for clogs or leaks in Zones 1 and 5. Turn compost piles in Zone 0 and Zone 8 every 3–4 days. Rotate cover crops in Zones 3 and 7 to prevent soil compaction.
+5. Recurring: Inspect drip lines for wear or damage. Replace damaged sections. Check compost pile temperatures and moisture levels. Rotate cover crop types in Zones 3 and 7 to maintain soil health.
+
+Assumptions and field checks
+----------------------------
+- A 60 × 40 m rectangular site was assumed for this concept. Replace it with your measured site dimensions.
+- Climate, slope, flood exposure, soil, water availability, and utility locations need site verification.
+
+Offline references
+------------------
+- Drip irrigation · appropedia_en_all_maxi_2026-02.zim · Drip_irrigation
+- Composting · appropedia_en_all_maxi_2026-02.zim · Composting
+- Cover crops · appropedia_en_all_maxi_2026-02.zim · Cover_crops

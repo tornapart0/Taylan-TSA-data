@@ -1,0 +1,45 @@
+{
+  "title": "Calibration Plate",
+  "features": [
+    {
+      "operation": "add",
+      "shape": "box",
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        60,
+        30,
+        5
+      ]
+    },
+    {
+      "operation": "cut",
+      "shape": "cylinder",
+      "center": [
+        0,
+        0,
+        0.0
+      ],
+      "size": [
+        8,
+        7.0
+      ],
+      "through": true
+    }
+  ],
+  "unknowns": [],
+  "evidenceIds": [
+    1
+  ],
+  "source": "",
+  "sources": [
+    {
+      "name": "Test Fixture Calibration Plate.txt",
+      "location": "",
+      "quote": "Calibration plate experiment. The test fixture is a rectangular calibration plate with overall dimensions 60 mm long, 30 mm wide and 5 mm thick. It has one centered 8 mm diameter cylindrical through-hole perpendicular to its wide face."
+    }
+  ]
+}

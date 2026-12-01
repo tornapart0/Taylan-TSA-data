@@ -1,0 +1,28 @@
+Community Farm Site Map & Operating Plan — Oregon
+=================================================
+
+Operating plan
+--------------
+1. Before planting, walk the parcel. Confirm access, sun, drainage, water source, and soil conditions; mark the beds and paths in the field.
+2. Assign a weekly steward for irrigation, tools, and maintenance. Check soil moisture, clear blocked lines, and keep a record of repairs.
+3. Use a local planting calendar. Log crop families and cover crops by bed, then review the rotation and workload at the end of each season.
+4. Setup: Install solar panels and connect to drip irrigation lines. Place compost bins near vegetable beds. Lay out raised beds and cover crop zones. Secure access gates and buffer zones.
+5. Weekly: Check drip irrigation flow, refill water storage, inspect compost bins for moisture and aeration. Rotate cover crops and harvest early-season vegetables.
+6. Monthly: Turn compost, add new organic material, prune pollinator strip. Inspect irrigation lines for leaks or clogs. Clean utility shed and tools.
+7. Seasonal: In spring, plant cover crops and vegetable beds. In fall, harvest late-season crops, mulch beds, and prepare for winter. In winter, cover beds with straw or plastic to protect roots.
+8. Spring: Plant cover crops and vegetable beds. Install drip irrigation lines. Check solar panel output and water storage levels. Prepare compost bins for new material.
+9. Summer: Monitor irrigation and crop health. Harvest vegetables. Maintain pollinator strip. Check compost for readiness. Clean irrigation lines and tools.
+10. Fall: Harvest late-season crops. Mulch beds. Add compost to beds. Inspect irrigation and utility systems. Prepare for winter. Store tools and equipment.
+
+Assumptions and field checks
+----------------------------
+- Site dimensions were supplied in the request. Verify the actual boundary and orientation in the field.
+- Climate, slope, flood exposure, soil, water availability, and utility locations need site verification.
+- Oregon spans multiple habitats. Use the site’s actual ecoregion and local observations when selecting plants.
+
+Offline references
+------------------
+- Drip irrigation · appropedia_en_all_maxi_2026-02.zim · Drip_irrigation
+- Composting · appropedia_en_all_maxi_2026-02.zim · Composting
+- Cover crops · appropedia_en_all_maxi_2026-02.zim · Cover_crops
+- EPA · U.S. Level III Ecoregion Descriptions
